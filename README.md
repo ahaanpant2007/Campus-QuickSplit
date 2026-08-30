@@ -1,17 +1,31 @@
-# flutter_application_1
+# Campus QuickSplit 🚀
 
-A new Flutter project.
+An intuitive Flutter web application designed for college student groups to effortlessly log expenses, split costs flexibly, analyze spending, and settle debts efficiently.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📌 Features
 
-A few resources to get you started if this is your first Flutter project:
+### Phase 1: Core Expense Tracker
+- **Equal Cost Division:** Automatically splits total expenses equally among predefined group members (Ahaan, Aryan, Atul, Keshav, Shabbir, Tanuj).
+- **Net Balances Dashboard:** Highlights positive and negative individual balances in real-time.
+- **Dark/Light Theme:** Built-in theme switcher in the app bar.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Phase 2: Advanced Dynamic Splits
+- **Specific Amount Splitting:** Custom currency allocations per member with strict total validation.
+- **Ratio % Splitting:** Percentage-based split calculations ensuring accurate 100% distribution.
+- **Validation Alerts:** Interactive error messages for mismatched custom split totals.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Phase 3: Analytics & Debt Resolution
+- **Minimum Debt Resolution Algorithm:** Calculates the fewest possible transactions required to clear all group debts.
+- **Category Analytics Chart:** Dynamic bar graph breaking down spending across categories (Food, Auto Ride, Printout, Subscription).
+- **Activity Log & Undo Delete:** View itemized expenses and restore mistakenly deleted items via SnackBar alerts.
+
+---
+
+## 🛠️ How to Run
+1. Ensure Flutter SDK is installed.
+2. Clone this repository.
+3. Run the application in Chrome:
+   ```bash
+   flutter run -d chrome
